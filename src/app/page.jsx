@@ -1,5 +1,3 @@
-// src/app/page.jsx
-
 "use client";
 
 import { useEffect, useState } from "react";
@@ -20,9 +18,11 @@ export default function Home() {
   }, []);
 
   return (
-    <div className="p-6">
-      <AddLead onAdd={(lead) => setLeads([lead, ...leads])} />
-      <LeadsList leads={leads} refresh={fetchLeads} />
-    </div>
+    <div className="min-h-screen bg-gray-50 p-6">
+  <div className="max-w-2xl mx-auto">
+    <AddLead onAdd={(lead) => setLeads([lead, ...leads])} />
+    <LeadsList leads={leads} refresh={fetchLeads} />
+  </div>
+</div>
   );
 }

@@ -1,5 +1,3 @@
-// src/models/Lead.js
-
 import mongoose from "mongoose";
 
 const LeadSchema = new mongoose.Schema(
@@ -27,7 +25,6 @@ const LeadSchema = new mongoose.Schema(
     nextFollowUpAt: { type: Date },
 
     notes: { type: String },
-
   },
   { timestamps: true }
 );
